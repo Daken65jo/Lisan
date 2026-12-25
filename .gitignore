@@ -1,0 +1,29 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ruff_cache/
+.pytest_cache/
+
+# Build & release artifacts
+target/
+dist/
+build/
+node_modules/
+*.spec.bak
+*.zip
+*.rar
+*.7z
+*.pdb
+*.exe
+
+# Local logs, settings, caches & secrets
+*.log
+*.ini
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
